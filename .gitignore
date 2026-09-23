@@ -15,8 +15,6 @@
 .deploy-state
 
 # Environment and secrets
-.env
-.env.*
 !.env.example
 *.key
 *.pem
@@ -34,7 +32,6 @@ Thumbs.db
 
 # IDE / Editor
 .idea/
-.vscode/
 *.swp
 *.swo
 *~
@@ -67,3 +64,5 @@ tarpaulin-report.html
 test_snapshots/
 **/test_snapshots/
 .coverage
+config.bat
+node_modules
